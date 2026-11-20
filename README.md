@@ -18,3 +18,6 @@ JWT and secure cookies for sessions; bcryptjs for password hashing
 Helmet and express-rate-limit for security protections
 Nodemailer for optional email delivery
 See the client package manifest, admin package manifest, and backend package manifest.
+
+
+his
