@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url'
 
 export default defineConfig({
   root: fileURLToPath(new URL('.', import.meta.url)),
+  base: '/Login/',
   plugins: [
     react(),
     babel({ presets: [reactCompilerPreset()] }),

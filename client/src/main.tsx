@@ -10,7 +10,7 @@ applySavedTheme()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/Login">
       <App />
     </BrowserRouter>
   </StrictMode>,
