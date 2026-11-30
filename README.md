@@ -20,4 +20,3 @@ Nodemailer for optional email delivery
 See the client package manifest, admin package manifest, and backend package manifest.
 
 
-his
