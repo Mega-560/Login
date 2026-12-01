@@ -21,7 +21,7 @@ function AuthLayout() {
       <div className="catalog-login-layout">
         <section className="catalog-login-info" aria-label={t('Automotive catalogue information')}>
           <div className="catalog-login-illustration">
-            <img src="/login-automotive.svg" alt={t('Automotive parts arranged around a vehicle catalogue')} />
+            <img src={`${import.meta.env.BASE_URL}login-automotive.svg`} alt={t('Automotive parts arranged around a vehicle catalogue')} />
           </div>
           <div className="catalog-login-warning">
             <strong>{t('LOGIN WARNING')}</strong>
