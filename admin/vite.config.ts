@@ -2,7 +2,8 @@ import react, { reactCompilerPreset } from '@vitejs/plugin-react'
 import babel from '@rolldown/plugin-babel'
 import { defineConfig } from 'vite'
 
-export default defineConfig({
+export default defineConfig(({ command }) => ({
+  base: command === 'build' ? '/Login/admin/' : '/',
   plugins: [
     react(),
     babel({ presets: [reactCompilerPreset()] }),
@@ -15,4 +16,4 @@ export default defineConfig({
       '/api': 'http://127.0.0.1:4000',
     },
   },
-})
+}))

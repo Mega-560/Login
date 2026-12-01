@@ -19,4 +19,15 @@ Helmet and express-rate-limit for security protections
 Nodemailer for optional email delivery
 See the client package manifest, admin package manifest, and backend package manifest.
 
+## GitHub Pages deployment
+
+The GitHub Actions workflow in `.github/workflows/deploy-pages.yml` builds both frontends and publishes them from the `main` branch:
+
+- Client: https://mega-560.github.io/Login/
+- Admin: https://mega-560.github.io/Login/admin/
+
+In the repository settings, open **Pages** and set **Build and deployment** to **GitHub Actions**. Then push to `main`, or run **Deploy client and admin to GitHub Pages** from the Actions tab.
+
+GitHub Pages only hosts static files. The Express API and SQLite database must be deployed separately; configure the frontends to use the deployed API URL for API-backed features to work.
+
 
