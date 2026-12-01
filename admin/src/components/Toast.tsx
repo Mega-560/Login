@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { createPortal } from 'react-dom'
 
 interface ToastProps {
   message: string
@@ -14,7 +15,7 @@ function Toast({ message, type = 'info', onDismiss }: ToastProps) {
     return () => window.clearTimeout(timeoutId)
   }, [message])
 
-  return (
+  return createPortal(
     <div
       className={`toast-notification toast-${type}${isClosing ? ' toast-closing' : ''}`}
       role={type === 'error' ? 'alert' : 'status'}
@@ -24,7 +25,8 @@ function Toast({ message, type = 'info', onDismiss }: ToastProps) {
     >
       <span>{message}</span>
       <button type="button" aria-label="Dismiss notification" title="Dismiss notification" onClick={() => setIsClosing(true)}>×</button>
-    </div>
+    </div>,
+    document.body,
   )
 }
 

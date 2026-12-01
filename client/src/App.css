@@ -1190,7 +1190,7 @@
 
 .toast-notification {
 	position: fixed;
-	z-index: 20;
+	z-index: 1100;
 	top: 24px;
 	right: 24px;
 	display: flex;
