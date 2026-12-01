@@ -1,3 +1,8 @@
+import react, { reactCompilerPreset } from '@vitejs/plugin-react'
+import babel from '@rolldown/plugin-babel'
+import { fileURLToPath } from 'node:url'
+import { defineConfig } from 'vite'
+
 export default defineConfig({
   root: fileURLToPath(new URL('.', import.meta.url)),
 
