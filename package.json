@@ -1,0 +1,13 @@
+{
+  "name": "nexusflow-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n API,CLIENT,ADMIN \"npm:dev:api\" \"npm:dev:client\" \"npm:dev:admin\"",
+    "dev:api": "npm run api:dev --prefix database",
+    "dev:client": "npm run dev --prefix client",
+    "dev:admin": "npm run dev --prefix admin"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

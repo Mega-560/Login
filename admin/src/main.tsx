@@ -8,14 +8,14 @@ import { applySavedTheme } from './theme'
 
 const githubPagesRoute = new URLSearchParams(window.location.search).get('__gh_route')
 if (githubPagesRoute) {
-  window.history.replaceState(null, '', `/Login${githubPagesRoute}`)
+  window.history.replaceState(null, '', `/Login/admin${githubPagesRoute}`)
 }
 
 applySavedTheme()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <BrowserRouter basename={import.meta.env.PROD ? '/Login' : undefined}>
+    <BrowserRouter basename={import.meta.env.PROD ? '/Login/admin' : undefined}>
       <App />
     </BrowserRouter>
   </StrictMode>,

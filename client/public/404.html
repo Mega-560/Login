@@ -5,9 +5,11 @@
     <script>
       const path = window.location.pathname
       const adminPrefix = '/Login/admin/'
-      const appBase = path.startsWith(adminPrefix) ? adminPrefix : '/Login/'
-      const route = path.startsWith('/Login/')
-        ? path.slice('/Login'.length) + window.location.search + window.location.hash
+      const isAdmin = path.startsWith(adminPrefix)
+      const appBase = isAdmin ? adminPrefix : '/Login/'
+      const routePrefix = isAdmin ? '/Login/admin' : '/Login'
+      const route = path.startsWith(routePrefix)
+        ? path.slice(routePrefix.length) + window.location.search + window.location.hash
         : '/'
 
       window.location.replace(`${appBase}?__gh_route=${encodeURIComponent(route)}`)
